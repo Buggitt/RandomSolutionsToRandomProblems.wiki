@@ -29,3 +29,10 @@ Can't use VCC pin to power the module, but the Vraw pin works (using the 5v vers
 `PIN 5  (SI)     --      PIN 16`  
 `PIN 6  (SCK)    --      PIN 15`  
 `PIN 7  (CS)     --      PIN 10`  
+
+
+
+
+
+References:  
+https://forum.arduino.cc/index.php?topic=211586.0
